@@ -1,5 +1,3 @@
-# democracy-ia Governance <sup><mark><em>DRAFT</em></mark></sup>
-
 > <img align="bottom" alt="info" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/info.svg"> This document answers the questions:
 >
 > - What is (the purpose of) governance?

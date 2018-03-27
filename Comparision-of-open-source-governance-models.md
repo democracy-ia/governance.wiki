@@ -1,5 +1,3 @@
-# Comparision of open-source governance models
-
 > <img align="info" alt="quote" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/info.svg"> 
 
 1. [Node.js `GOVERNANCE.md`](https://github.com/nodejs/node/blob/master/GOVERNANCE.md)

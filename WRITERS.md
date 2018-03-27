@@ -1,5 +1,3 @@
-# WRITERS
-
 > <img alt="info" align="bottom" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/info.svg"> Editorial guidelines for technical writers.
 
 ## Table of contents

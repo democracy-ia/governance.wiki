@@ -1,5 +1,3 @@
-# Title
-
 > Short summary.
 
 ## Table of contents
