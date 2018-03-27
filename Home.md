@@ -1,25 +1,244 @@
-> Welcome to the `democracy-ia/governance` wiki!
+# democracy-ia Governance <sup><mark><em>DRAFT</em></mark></sup>
+
+> <img align="bottom" alt="info" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/info.svg"> This document answers the questions:
+>
+> - What is (the purpose of) governance?
+> - Why is governance necessary?
+> - How much governance do we need?
 
 ## Table of contents
 
+<!-- toc -->
 
+- [Challenge: mainitaining common vision and purpose](#challenge-mainitaining-common-vision-and-purpose)
+- [Definitions](#definitions)
+  * [Program](#program)
+  * [Governance](#governance)
+- [Goals](#goals)
+  * [Purposes of governance frameworks](#purposes-of-governance-frameworks)
+  * [Measuring success](#measuring-success)
+- [Governance operating models](#governance-operating-models)
+  * [Operating model components](#operating-model-components)
+  * [Component definitions](#component-definitions)
+- [Open source governance operating models](#open-source-governance-operating-models)
+- [References](#references)
 
-## Background
+<!-- tocstop -->
 
-[!Illustrative governance operating model][gov-op-model-image]][gov-op-model-url]
+<!-- tocend -->
 
+## Challenge: mainitaining common vision and purpose
 
-## Open source governance operating models
+**democracy-ia** is an organization of designers, engineers, and architects working
+on multiple "projects." These projects should align with **democracy-ia's** common vision
+of a citizenry that demands transparent and open federal, state, county, and local governments.
 
-> <img align="info" alt="quote" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/info.svg"> 
+## Definitions
 
-1. [Node.js `GOVERNANCE.md`](https://github.com/nodejs/node/blob/master/GOVERNANCE.md)
+### Program
 
-   > <img align="left" alt="quote" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/quote.svg"> The Node.js project is governed by its Collaborators, including a Technical Steering Committee (TSC) which is responsible for high-level guidance of the project.
-   >
-   > Its Collaborators. (2018) node/GOVERNANCE.md at master · nodejs/node. Retrieved March 26, 2018, from <https://github.com/nodejs/node/blob/master/GOVERNANCE.md>
+A _program_ is:
 
-[gov-op-model-image]: governance-operating-model.png
+> <dfn title="program">A collection of projects with a common goal or success "vision" under integrated management. These projects consist of people, technology, and processes aimed at implementing significant...change.</dfn> <sup><a href="#ref-program" title="View reference">[1]</a></sup>
+
+### Governance
+
+_Governance_ is the <q cite="http://www.businessdictionary.com/definition/governance.html"><dfn title="governance">Establishment of policies, and continuous monitoring of their proper implementation, by the members of the governing body of an organization. It includes the mechanisms required to balance the powers of the members (with the associated accountability), and their primary duty of enhancing the prosperity and viability of the organization.</dfn></q> <sup><a href="#ref-goverenance" title="View reference">[2]</a></sup>
+
+## Goals
+
+Program governance aims to:
+
+1. Define and implement a structure within which to execute program management and administration;
+
+1. Provide active direction, periodically review interim results, and identify and execute adjustments to ensure achievement of the planned outcome (which contributes to success of our overall strategy).
+
+### Purposes of governance frameworks
+
+A _governance framework_ articulates a governance program's
+
+1. Required components/elements;
+
+1. Roles and responsibilities of board members and management; and
+
+1. Relationships among governance, risk management, and organizational culture.
+
+### Measuring success
+
+Orgnanizations also use governance frameworks to assess the effectiveness and
+maturity of their governance programs.
+
+## Governance operating models
+
+> <img align="left" alt="quote" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/quote.svg"> A governance operating model is the mechanism used by the board and management to translate the elements of the governance framework and policies into practices, procedures, and job responsibilities within the corporate governance infrastructure. <sup><a href="#ref-goverenance-operating-model">[3]</a></sup>
+
+### Operating model components
+
+Most governance operating models can be viewed as a collection of "components."
+
+<table>
+  <thead></thead>
+  <tfoot>
+    <tr>
+      <th colspan="3"></th>
+    </tr>
+  </tfoot>
+  <tbody>
+    <tr>
+      <th colspan="3"></th>
+    </tr>
+    <tr>
+      <th colspan="3">
+        Structure
+      </th>
+    </tr>
+    <tr>
+      <td align="center" valign="top">
+        Organizational design and reporting structure</td>
+      <td align="center" valign="top">&nbsp;</td>
+      <td align="center" valign="top">
+        Committee(s) structure and charters</td>
+    </tr>
+    <tr>
+      <th colspan="3">
+        Oversight responsibilities
+      </th>
+    </tr>
+    <tr>
+      <td align="center" valign="top">
+        Board oversight and responsibilities</td>
+      <td align="center" valign="top">
+        Management accountability and authority</td>
+      <td align="center" valign="top">
+        Committee(s) authorities and responsibilities</td>
+    </tr>
+    <tr>
+      <th colspan="3">
+        Talent and culture
+      </th>
+    </tr>
+    <tr>
+      <td align="center" valign="top">
+        Performance management and incentives</td>
+      <td align="center" valign="top">
+        Business and operating principles</td>
+      <td align="center" valign="top">
+        Leadership development and talent programs</td>
+    </tr>
+    <tr>
+      <th colspan="3">
+        Infrastructure
+      </th>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">
+        Reporting and communication
+      </td>
+      <td align="center" valign="middle">
+        Policies and procedures
+      </td>
+      <td align="center" valign="middle">
+        Technology
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+### Component definitions
+
+<dl>
+  <dt>Structure</dt>
+  <dd>Organizations designed to control and support functions.
+    <dl>
+      <dt>Organizational design and reporting structure</dt>
+      <dd>
+        <mark>DRAFT</mark>
+      </dd>
+      <dt>Committee(s) structure and charters</dt>
+      <dd>
+        <mark>DRAFT</mark>
+      </dd>
+    </dl>
+  </dd>
+
+  <dt>Oversight responsibilities</dt>
+  <dd>Define board, committee, and management duties; accountability matrices; and hiring/firing authority.
+    <dl>
+      <dt>Board oversight and responsibilities</dt>
+      <dd>
+        <mark>DRAFT</mark>
+      </dd>
+      <dt>Management accountability and authority</dt>
+      <dd>
+        <mark>DRAFT</mark>
+      </dd>
+      <dt>Committee(s) authorities and responsibilities</dt>
+      <dd>
+        <mark>DRAFT</mark>
+      </dd>
+    </dl>
+  </dd>
+
+  <dt>Talent and culture</dt>
+  <dd>Encourage activities and reward behaviors with (some form of) capital.
+    <dl>
+      <dt>Performance management and incentives</dt>
+      <dd>
+        <mark>DRAFT</mark>
+      </dd>
+      <dt>Business and operating principles</dt>
+      <dd>
+        <mark>DRAFT</mark>
+      </dd>
+      <dt>Leadership development and talent programs</dt>
+      <dd>
+        <mark>DRAFT</mark>
+      </dd>
+    </dl>
+  </dd>
+
+  <dt>Infrastructure</dt>
+  <dd>Enables, enforces, supports, measures, and reports.
+    <dl>
+      <dt>Reporting and communication</dt>
+      <dd>
+        <mark>DRAFT</mark>
+      </dd>
+      <dt>Policies and procedures</dt>
+      <dd>
+        <mark>DRAFT</mark>
+      </dd>
+      <dt>Technology</dt>
+      <dd>
+        <mark>DRAFT</mark>
+      </dd>
+    </dl>
+  </dd>
+</dl>
+
+## Summary
+
+We've covered what governance is and why its important.
+
+Next, we'll [compare and contrast open source governance models](Comparision-of-open-source-governance-models).
+
+## References
+
+<a name="ref-program"></a>
+
+- **[1]** Michael Hanford. (2018) Defining program governance and structure. Retrieved March 27, 2018, from <https://www.ibm.com/developerworks/rational/library/apr05/hanford/>
+
+<a name="ref-goverenance"></a>
+
+- **[2]** BusinesDictionary.com. (2018) What is governance? definition and meaning - BusinessDictionary.com. Retrieved March 26, 2018, from <http://www.businessdictionary.com/definition/governance.html>
+
+<a name="ref-goverenance-operating-model"></a>
+
+- **[3]** Deloitt. (2018) Developing an effective governance operating model. Retrieved March 26, 2018, from <https://www2.deloitte.com/content/dam/Deloitte/global/Documents/Financial-Services/dttl-fsi-US-FSI-Developinganeffectivegovernance-031913.pdf>
+
+<!-- ⛔️ Link references ⛔️  -->
+
+[bd-def-governance-url]: http://www.businessdictionary.com/definition/governance.html
 [gov-op-model-url]: https://www2.deloitte.com/content/dam/Deloitte/global/Documents/Financial-Services/dttl-fsi-US-FSI-Developinganeffectivegovernance-031913.pdf
 
 <!-- ⛔️ CI Services ⛔️  -->
@@ -222,4 +441,3 @@
 [icon-octicon-versions]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/versions.svg
 [icon-octicon-watch]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/watch.svg
 [icon-octicon-x]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/x.svg
-
