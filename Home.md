@@ -72,7 +72,7 @@ maturity of their governance programs.
 
 ### Operating model components
 
-Most governance operating models can be viewed as a collection of "components."
+Governance operating models can be viewed as a collection of "components" that serve a purpose or function.
 
 <table>
   <thead></thead>
